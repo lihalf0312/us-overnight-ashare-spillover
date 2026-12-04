@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-label="开盘时序复核前后的表现"><rect width="960" height="450" rx="14" fill="white"/><g font-family="Inter,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="40" y="55" font-size="28" fill="#1b3552" font-weight="700" text-anchor="start">开盘时序复核前后的表现</text>
+<text x="40" y="84" font-size="16" fill="#1b3552" font-weight="400" text-anchor="start">算术年化净收益｜历史回测</text>
+<line x1="80" x2="925" y1="346.0" y2="346.0" stroke="#e4eaf1"/>
+<text x="68" y="350.0" font-size="12" fill="#1b3552" font-weight="400" text-anchor="end">-5%</text>
+<line x1="80" x2="925" y1="320.0" y2="320.0" stroke="#8497aa"/>
+<text x="68" y="324.0" font-size="12" fill="#1b3552" font-weight="400" text-anchor="end">0%</text>
+<line x1="80" x2="925" y1="268.0" y2="268.0" stroke="#e4eaf1"/>
+<text x="68" y="272.0" font-size="12" fill="#1b3552" font-weight="400" text-anchor="end">10%</text>
+<line x1="80" x2="925" y1="216.0" y2="216.0" stroke="#e4eaf1"/>
+<text x="68" y="220.0" font-size="12" fill="#1b3552" font-weight="400" text-anchor="end">20%</text>
+<line x1="80" x2="925" y1="164.0" y2="164.0" stroke="#e4eaf1"/>
+<text x="68" y="168.0" font-size="12" fill="#1b3552" font-weight="400" text-anchor="end">30%</text>
+<line x1="80" x2="925" y1="112.0" y2="112.0" stroke="#e4eaf1"/>
+<text x="68" y="116.0" font-size="12" fill="#1b3552" font-weight="400" text-anchor="end">40%</text>
+<rect x="146" y="302.944" width="42" height="17.055999999999983" rx="2" fill="#a1acb9"/>
+<text x="167" y="296.944" font-size="13" fill="#1b3552" font-weight="700" text-anchor="middle">3.28%</text>
+<rect x="202" y="308.456" width="42" height="11.543999999999983" rx="2" fill="#2184c6"/>
+<text x="223" y="302.456" font-size="13" fill="#1b3552" font-weight="700" text-anchor="middle">2.22%</text>
+<rect x="258" y="305.752" width="42" height="14.24799999999999" rx="2" fill="#1c826e"/>
+<text x="279" y="299.752" font-size="13" fill="#1b3552" font-weight="700" text-anchor="middle">2.74%</text>
+<text x="223" y="370" font-size="15" fill="#1b3552" font-weight="700" text-anchor="middle">三腿（剔除 IM–IC）</text>
+<rect x="427" y="293.636" width="42" height="26.363999999999976" rx="2" fill="#a1acb9"/>
+<text x="448" y="287.636" font-size="13" fill="#1b3552" font-weight="700" text-anchor="middle">5.07%</text>
+<rect x="483" y="311.94" width="42" height="8.060000000000002" rx="2" fill="#2184c6"/>
+<text x="504" y="305.94" font-size="13" fill="#1b3552" font-weight="700" text-anchor="middle">1.55%</text>
+<rect x="539" y="310.588" width="42" height="9.411999999999978" rx="2" fill="#1c826e"/>
+<text x="560" y="304.588" font-size="13" fill="#1b3552" font-weight="700" text-anchor="middle">1.81%</text>
+<text x="504" y="370" font-size="15" fill="#1b3552" font-weight="700" text-anchor="middle">四腿组合（部分复核）</text>
+<rect x="708" y="142.576" width="42" height="177.424" rx="2" fill="#a1acb9"/>
+<text x="729" y="136.576" font-size="13" fill="#1b3552" font-weight="700" text-anchor="middle">34.12%</text>
+<rect x="764" y="320" width="42" height="8.839999999999975" rx="2" fill="#2184c6"/>
+<text x="785" y="343.84" font-size="13" fill="#1b3552" font-weight="700" text-anchor="middle">-1.70%</text>
+<rect x="820" y="320" width="42" height="16.172000000000025" rx="2" fill="#1c826e"/>
+<text x="841" y="351.172" font-size="13" fill="#1b3552" font-weight="700" text-anchor="middle">-3.11%</text>
+<text x="785" y="370" font-size="15" fill="#1b3552" font-weight="700" text-anchor="middle">IM–IC 价差</text>
+<rect x="40" y="390" width="14" height="14" rx="3" fill="#a1acb9"/>
+<text x="61" y="402" font-size="14" fill="#1b3552" font-weight="400" text-anchor="start">原口径</text>
+<rect x="280" y="390" width="14" height="14" rx="3" fill="#2184c6"/>
+<text x="301" y="402" font-size="14" fill="#1b3552" font-weight="400" text-anchor="start">09:32 成交代理</text>
+<rect x="520" y="390" width="14" height="14" rx="3" fill="#1c826e"/>
+<text x="541" y="402" font-size="14" fill="#1b3552" font-weight="400" text-anchor="start">09:35 成交代理</text>
+<text x="40" y="432" font-size="14" fill="#1b3552" font-weight="400" text-anchor="start">三腿与四腿对照均保留原现货腿，仅重算期货腿。</text>
+</g></svg>
